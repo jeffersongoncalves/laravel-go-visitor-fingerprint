@@ -2,6 +2,10 @@
 
 # Laravel Go Visitor Fingerprint
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-visitor-fingerprint/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-visitor-fingerprint?style=flat-square)](LICENSE.md)
+
 Privacy-first visitor fingerprinting for [Laravel for Go](https://go.laravel.com). It covers:
 
 - user-agent parsing (browser, OS and device) and bot detection;
